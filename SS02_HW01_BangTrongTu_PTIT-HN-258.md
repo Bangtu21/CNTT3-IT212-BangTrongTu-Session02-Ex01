@@ -1,0 +1,12 @@
+- Đáp án lựa chọn: C
+- Phân tích phương án C là tối ưu nhất:
+  - 1. Viết tài liệu API Guide bằng WebChat đây là nhiệm vụ chủ yếu xử lý văn bản nên không cần truy cập toàn bộ mã nguồn dự án
+  - 2. Refactor đối tượng Book trên nhiều file → Dùng Agentic/Repository-wide Assistant điều này giải quyết trực tiếp giới hạn Context Window vì công cụ có thể truy cập ngữ cảnh rộng hơn so với việc copy từng file vào Web Chat
+  - 3. Sửa lỗi cú pháp nhỏ → Dùng Inline Assistant điều này giúp giảm tối đa thời gian và chi phí chuyển đổi ngữ cảnh.
+- Chỉ rõ nhược điểm của 2 phương án còn lại
+  - Phương án A:
+    - Phải liên tục copy/paste giữa IDE và Web Chat.
+    - Dễ mất ngữ cảnh, tốn thời gian, khó refactor nhiều file đồng bộ.
+  - Phương án B:
+    - Không tối ưu cho việc viết tài liệu.
+    - Khả năng hiểu và cập nhật toàn bộ dự án hạn chế hơn Agentic Assistant.
